@@ -3861,7 +3861,7 @@
     "timing": "23:43",
     "venue": "The Ranch",
     "highlighted": true,
-    "notes": "\nExpressive, inspired, molten playing from Brian drives the first half, followed by an unusual, patient, emotive, spacious jam that gets out there before bridging back gracefully to a close.\n"
+    "notes": "\nExpressive, inspired, molten playing from Brian drives the first half, followed by an unusually emotive, spacious jam that gets out there before bridging back gracefully to a close.\n"
   },
   {
     "date": "2026-02-18",
@@ -6478,5 +6478,12 @@
     "timing": "18:52",
     "venue": "Park West",
     "notes": "\nHard-hitting, straightforward outing that packs on the synths and bursts with a big sound.\n"
+  },
+  {
+    "date": "2026-12-06",
+    "song": "Tainted Love",
+    "timing": "13:26",
+    "venue": "Kenny's Westside Pub",
+    "notes": "\nStraightforward outing that runs hot with electronics.\n"
   }
 ]
